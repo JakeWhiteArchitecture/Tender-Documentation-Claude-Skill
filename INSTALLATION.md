@@ -28,9 +28,7 @@ tender-documentation/
 
 GitHub sometimes adds `-main` to the folder name (e.g. `tender-documentation-main`). If so, rename it to just `tender-documentation`, then re-zip the folder.
 
-**Important:** The ZIP must contain the folder — not the files loose at root level.
-
-### 3. Upload to Claude
+### 3. Upload the original ZIP to Claude
 
 1. Go to [claude.ai/settings/capabilities](https://claude.ai/settings/capabilities)
 2. Scroll to the **Skills** section
