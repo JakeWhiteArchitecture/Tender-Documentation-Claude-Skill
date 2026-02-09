@@ -73,7 +73,6 @@ The full list is presented to the client. They decide what to include and exclud
 ## Key Principles
 
 - **Architectural outputs only** — no consultant deliverables (structural calcs, SAP, acoustics)
-- **No workmanship liability** — workmanship is always the contractor's responsibility
 - **Confirm before adding** — visual observations are confirmed with the user before generating list items
 - **Documents requested one at a time** — no multi-upload chaos
 - **User decides** — the list is for consideration; professional judgement determines the final scope
